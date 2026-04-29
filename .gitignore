@@ -1,0 +1,12 @@
+# Build output (anchored to repo root so it doesn't match internal/site/)
+/site/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Go
+*.test
+*.out
